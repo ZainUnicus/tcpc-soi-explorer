@@ -1,0 +1,8 @@
+# local virtualenv — never deploy this (platform-specific)
+venv/
+# python cruft
+__pycache__/
+*.pyc
+.DS_Store
+# editor/agent scratch
+.claude/
